@@ -214,9 +214,10 @@ stations:
     - sat:skylink-sk:315_C94_3_EB0000
     - sat:skylink-sk:4EA_76C1_16E_A00000
     - sat:skylink-sk:7477_3F0_1_C00000
+    - sat:skylink-sk:75FF_3F6_1_C00000
     - sat:skylink-sk:C25_1E78_71_820000
     - sat:skylink-sk:C2A_1E78_71_820000
-    updated_at: 1794162505
+    updated_at: 1795938188
   axn-white-central-europe:
     name: AXN White Central Europe
     logo: assets/logos/stations/axn-white-central-europe.png
