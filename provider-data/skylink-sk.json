@@ -5,12 +5,12 @@
     "type": "vhannibal",
     "url": "https://www.vhannibal.net/download_setting.php?action=download&id=6",
     "settings": "Vhannibal TV bouquets (72 files)",
-    "sha256": "605210932d49d6ac8e179f327c69296e83ab90cfc61af16bb8ed587aa407dc85",
+    "sha256": "790044c05d47340bfcdd4ea75762e0c40133ac9ebce59fa5fee8c5649a8ed126",
     "artwork_mode": "manual",
     "upstream_logos_imported": false
   },
   "stats": {
-    "channels_parsed": 4520,
+    "channels_parsed": 4531,
     "upstream_logos_imported": 0
   },
   "channels": [
@@ -1083,7 +1083,7 @@
     },
     {
       "id": "travelxp-11fb",
-      "name": "TravelXP 4K",
+      "name": "TRAVELXP 4K",
       "station_key": "travelxp",
       "service_reference": "1:0:1F:11FB:2B5C:13E:820000:0:0:0:",
       "provider_group": "skylink-sk",
@@ -1388,12 +1388,12 @@
       "id": "super-4233",
       "name": "Super!",
       "station_key": "super",
-      "service_reference": "1:0:1:4233:2F44:13E:820000:0:0:0:",
+      "service_reference": "1:0:16:4233:2F44:13E:820000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
-        "1",
         "16",
+        "1",
         "19"
       ],
       "satellite_position": "13E",
@@ -2300,9 +2300,9 @@
       "frequency_mhz": 12034
     },
     {
-      "id": "twilight-collection-106c",
-      "name": "Twilight Collection",
-      "station_key": "twilight-collection",
+      "id": "cinema-christmas-106c",
+      "name": "Cinema Christmas",
+      "station_key": "cinema-christmas",
       "service_reference": "1:0:19:106C:2260:FBFF:820000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -5859,21 +5859,6 @@
       "frequency_mhz": 12635
     },
     {
-      "id": "7-8-tv-d2",
-      "name": "7/8 TV",
-      "station_key": "7-8-tv",
-      "service_reference": "1:0:16:D2:25E4:D5:820000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "16",
-        "1",
-        "19"
-      ],
-      "satellite_position": "13E",
-      "frequency_mhz": 12654
-    },
-    {
       "id": "скат-ea",
       "name": "СКАТ",
       "station_key": "скат",
@@ -6714,10 +6699,10 @@
       "frequency_mhz": 11464
     },
     {
-      "id": "prosieben-austria-14b5",
-      "name": "ProSieben HD AUSTRIA",
+      "id": "prosieben-austria-ef89",
+      "name": "ProSieben HD Austria",
       "station_key": "prosieben-austria",
-      "service_reference": "1:0:19:14B5:407:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:EF89:3F9:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -6726,7 +6711,7 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11671
+      "frequency_mhz": 11464
     },
     {
       "id": "atv-33ac",
@@ -6804,10 +6789,10 @@
       "frequency_mhz": 11244
     },
     {
-      "id": "sat-1-austria-14b4",
-      "name": "SAT.1 HD AUSTRIA",
+      "id": "sat-1-austria-ef88",
+      "name": "SAT.1 HD Austria",
       "station_key": "sat-1-austria",
-      "service_reference": "1:0:19:14B4:407:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:EF88:3F9:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -6816,7 +6801,7 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11671
+      "frequency_mhz": 11464
     },
     {
       "id": "vox-austria-2e91",
@@ -6894,22 +6879,6 @@
       "frequency_mhz": 12168
     },
     {
-      "id": "france-2-hdr-2016",
-      "name": "FRANCE 2 UHD HDR",
-      "station_key": "france-2-hdr",
-      "service_reference": "1:0:1F:2016:430:1:C00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1F",
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "19.2E",
-      "frequency_mhz": 11856
-    },
-    {
       "id": "france-2-245a",
       "name": "FRANCE 2",
       "station_key": "france-2",
@@ -6985,10 +6954,10 @@
       "frequency_mhz": 12168
     },
     {
-      "id": "6-ter-428f",
-      "name": "6 Ter",
-      "station_key": "6-ter",
-      "service_reference": "1:0:19:428F:446:1:C00000:0:0:0:",
+      "id": "6ter-2713",
+      "name": "6TER",
+      "station_key": "6ter",
+      "service_reference": "1:0:19:2713:44C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -6997,7 +6966,7 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12285
+      "frequency_mhz": 12402
     },
     {
       "id": "tmc-2015",
@@ -7225,10 +7194,10 @@
       "frequency_mhz": 11318
     },
     {
-      "id": "canal-sur-a-7729",
+      "id": "canal-sur-a-7599",
       "name": "CANAL SUR A.",
       "station_key": "canal-sur-a",
-      "service_reference": "1:0:1:7729:416:1:C00000:0:0:0:",
+      "service_reference": "1:0:1:7599:422:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -7237,7 +7206,7 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11156
+      "frequency_mhz": 10847
     },
     {
       "id": "la-1-2c88",
@@ -7849,10 +7818,10 @@
       "frequency_mhz": 11278
     },
     {
-      "id": "canal-plus-1-3d55",
+      "id": "canal-plus-1-1132",
       "name": "CANAL+ 1 HD",
       "station_key": "canal-plus-1",
-      "service_reference": "1:0:1:3D55:2C88:13E:820000:0:0:0:",
+      "service_reference": "1:0:1:1132:2AF8:13E:820000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -7861,7 +7830,7 @@
         "19"
       ],
       "satellite_position": "13E",
-      "frequency_mhz": 10796
+      "frequency_mhz": 10719
     },
     {
       "id": "canal-plus-film-32ce",
@@ -8042,6 +8011,21 @@
       ],
       "satellite_position": "13E",
       "frequency_mhz": 11488
+    },
+    {
+      "id": "filmmania-3e1d",
+      "name": "FilmMania",
+      "station_key": "filmmania",
+      "service_reference": "1:0:1:3E1D:2EE0:13E:820000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "13E",
+      "frequency_mhz": 10911
     },
     {
       "id": "warnertv-3dd5",
@@ -8991,10 +8975,10 @@
       "frequency_mhz": 12012
     },
     {
-      "id": "action-4286",
+      "id": "action-24ba",
       "name": "ACTION",
       "station_key": "action",
-      "service_reference": "1:0:19:4286:446:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24BA:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -9936,10 +9920,10 @@
       "frequency_mhz": 11758
     },
     {
-      "id": "tf1-serie-films-4291",
-      "name": "TF1 Serie Films",
-      "station_key": "tf1-serie-films",
-      "service_reference": "1:0:19:4291:446:1:C00000:0:0:0:",
+      "id": "tf1-series-films-2588",
+      "name": "TF1 SERIES FILMS",
+      "station_key": "tf1-series-films",
+      "service_reference": "1:0:19:2588:448:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -9948,13 +9932,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12285
+      "frequency_mhz": 12324
     },
     {
-      "id": "ab1-427d",
+      "id": "ab1-24bc",
       "name": "AB1",
       "station_key": "ab1",
-      "service_reference": "1:0:19:427D:446:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24BC:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -9981,10 +9965,10 @@
       "frequency_mhz": 12324
     },
     {
-      "id": "teva-271a",
+      "id": "teva-24c7",
       "name": "TEVA",
       "station_key": "teva",
-      "service_reference": "1:0:19:271A:44C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24C7:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -9993,13 +9977,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12402
+      "frequency_mhz": 12285
     },
     {
-      "id": "novelas-plus-2590",
+      "id": "novelas-plus-20d7",
       "name": "NOVELAS+",
       "station_key": "novelas-plus",
-      "service_reference": "1:0:19:2590:448:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:20D7:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -10008,7 +9992,7 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12324
+      "frequency_mhz": 12090
     },
     {
       "id": "m-plus-hits-78b6",
@@ -10370,21 +10354,6 @@
       ],
       "satellite_position": "13E",
       "frequency_mhz": 11488
-    },
-    {
-      "id": "sundance-3e1d",
-      "name": "Sundance HD",
-      "station_key": "sundance",
-      "service_reference": "1:0:1:3E1D:2EE0:13E:820000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "13E",
-      "frequency_mhz": 10911
     },
     {
       "id": "tvn-fabula-3dd6",
@@ -11678,21 +11647,6 @@
       "frequency_mhz": 12402
     },
     {
-      "id": "ab3-1006",
-      "name": "AB3",
-      "station_key": "ab3",
-      "service_reference": "1:0:16:1006:451:35:C00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "16",
-        "1",
-        "19"
-      ],
-      "satellite_position": "19.2E",
-      "frequency_mhz": 12515
-    },
-    {
       "id": "cstar-2335",
       "name": "CSTAR",
       "station_key": "cstar",
@@ -11738,10 +11692,10 @@
       "frequency_mhz": 12552
     },
     {
-      "id": "rmc-story-2075",
+      "id": "rmc-story-1db6",
       "name": "RMC STORY",
       "station_key": "rmc-story",
-      "service_reference": "1:0:19:2075:432:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:1DB6:434:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -11750,13 +11704,28 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11895
+      "frequency_mhz": 11934
     },
     {
-      "id": "planete-plus-crime-24c1",
+      "id": "ab3-1006",
+      "name": "AB3",
+      "station_key": "ab3",
+      "service_reference": "1:0:16:1006:451:35:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "16",
+        "1",
+        "19"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 12515
+    },
+    {
+      "id": "planete-plus-crime-20dd",
       "name": "PLANETE+CRIME",
       "station_key": "planete-plus-crime",
-      "service_reference": "1:0:19:24C1:43C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:20DD:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -11768,10 +11737,10 @@
       "frequency_mhz": 12090
     },
     {
-      "id": "rtl9-428b",
+      "id": "rtl9-24bb",
       "name": "RTL9",
       "station_key": "rtl9",
-      "service_reference": "1:0:19:428B:446:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24BB:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -11798,21 +11767,6 @@
       "frequency_mhz": 11934
     },
     {
-      "id": "olympia-tv-2581",
-      "name": "OLYMPIA TV",
-      "station_key": "olympia-tv",
-      "service_reference": "1:0:19:2581:448:1:C00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "19",
-        "1",
-        "16"
-      ],
-      "satellite_position": "19.2E",
-      "frequency_mhz": 12324
-    },
-    {
       "id": "mtv-22c5",
       "name": "MTV",
       "station_key": "mtv",
@@ -11828,10 +11782,10 @@
       "frequency_mhz": 11934
     },
     {
-      "id": "canal-plus-grand-ecran-207a",
+      "id": "canal-plus-grand-ecran-2329",
       "name": "CANAL+GRAND ECRAN",
       "station_key": "canal-plus-grand-ecran",
-      "service_reference": "1:0:19:207A:432:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:2329:442:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -11840,13 +11794,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11895
+      "frequency_mhz": 12207
     },
     {
-      "id": "chaine-evenement-271c",
+      "id": "chaine-evenement-24d3",
       "name": "CHAINE EVENEMENT",
       "station_key": "chaine-evenement",
-      "service_reference": "1:0:19:271C:44C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24D3:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -11855,7 +11809,7 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12402
+      "frequency_mhz": 12285
     },
     {
       "id": "movistar-plus-749a",
@@ -14433,10 +14387,10 @@
       "frequency_mhz": 12324
     },
     {
-      "id": "canal-plus-live-4-24d1",
+      "id": "canal-plus-live-4-20e3",
       "name": "CANAL+LIVE 4",
       "station_key": "canal-plus-live-4",
-      "service_reference": "1:0:19:24D1:43C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:20E3:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -14448,10 +14402,10 @@
       "frequency_mhz": 12090
     },
     {
-      "id": "canal-plus-live-5-24d0",
+      "id": "canal-plus-live-5-1db7",
       "name": "CANAL+LIVE 5",
       "station_key": "canal-plus-live-5",
-      "service_reference": "1:0:19:24D0:43C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:1DB7:434:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -14460,13 +14414,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12090
+      "frequency_mhz": 11934
     },
     {
-      "id": "canal-plus-live-6-207e",
+      "id": "canal-plus-live-6-1db8",
       "name": "CANAL+LIVE 6",
       "station_key": "canal-plus-live-6",
-      "service_reference": "1:0:19:207E:432:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:1DB8:434:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -14475,13 +14429,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11895
+      "frequency_mhz": 11934
     },
     {
-      "id": "canal-plus-live-7-2071",
+      "id": "canal-plus-live-7-1dbb",
       "name": "CANAL+LIVE 7",
       "station_key": "canal-plus-live-7",
-      "service_reference": "1:0:19:2071:432:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:1DBB:434:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -14490,13 +14444,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11895
+      "frequency_mhz": 11934
     },
     {
-      "id": "canal-plus-live-8-2072",
+      "id": "canal-plus-live-8-271b",
       "name": "CANAL+LIVE 8",
       "station_key": "canal-plus-live-8",
-      "service_reference": "1:0:19:2072:432:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:271B:44C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -14505,13 +14459,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11895
+      "frequency_mhz": 12402
     },
     {
-      "id": "canal-plus-live-9-2073",
+      "id": "canal-plus-live-9-271c",
       "name": "CANAL+LIVE 9",
       "station_key": "canal-plus-live-9",
-      "service_reference": "1:0:19:2073:432:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:271C:44C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -14520,13 +14474,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11895
+      "frequency_mhz": 12402
     },
     {
-      "id": "canal-plus-live-10-207c",
+      "id": "canal-plus-live-10-2590",
       "name": "CANAL+LIVE 10",
       "station_key": "canal-plus-live-10",
-      "service_reference": "1:0:19:207C:432:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:2590:448:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -14535,7 +14489,7 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11895
+      "frequency_mhz": 12324
     },
     {
       "id": "bein-sports-1-2462",
@@ -14628,10 +14582,10 @@
       "frequency_mhz": 12324
     },
     {
-      "id": "bein-sports-max-7-2585",
+      "id": "bein-sports-max-7-24c3",
       "name": "BEIN SPORTS MAX 7",
       "station_key": "bein-sports-max-7",
-      "service_reference": "1:0:19:2585:448:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24C3:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -14640,13 +14594,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12324
+      "frequency_mhz": 12285
     },
     {
-      "id": "bein-sports-max-8-2586",
+      "id": "bein-sports-max-8-24c4",
       "name": "BEIN SPORTS MAX 8",
       "station_key": "bein-sports-max-8",
-      "service_reference": "1:0:19:2586:448:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24C4:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -14655,13 +14609,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12324
+      "frequency_mhz": 12285
     },
     {
-      "id": "bein-sports-max-9-2587",
+      "id": "bein-sports-max-9-24c5",
       "name": "BEIN SPORTS MAX 9",
       "station_key": "bein-sports-max-9",
-      "service_reference": "1:0:19:2587:448:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24C5:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -14670,13 +14624,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12324
+      "frequency_mhz": 12285
     },
     {
-      "id": "bein-sports-max-10-2588",
+      "id": "bein-sports-max-10-24d2",
       "name": "BEIN SPORTS MAX 10",
       "station_key": "bein-sports-max-10",
-      "service_reference": "1:0:19:2588:448:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24D2:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -14685,13 +14639,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12324
+      "frequency_mhz": 12285
     },
     {
-      "id": "l-equipe-2076",
+      "id": "l-equipe-1db3",
       "name": "L'EQUIPE",
       "station_key": "l-equipe",
-      "service_reference": "1:0:19:2076:432:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:1DB3:434:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -14700,7 +14654,7 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11895
+      "frequency_mhz": 11934
     },
     {
       "id": "rmc-sport-1-2723",
@@ -14763,10 +14717,10 @@
       "frequency_mhz": 12090
     },
     {
-      "id": "automoto-la-chaine-427c",
-      "name": "AUTOMOTO la chaine",
+      "id": "automoto-la-chaine-24d0",
+      "name": "AUTOMOTO LA CHAINE",
       "station_key": "automoto-la-chaine",
-      "service_reference": "1:0:19:427C:446:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24D0:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -20040,6 +19994,21 @@
       "frequency_mhz": 11278
     },
     {
+      "id": "tvp-abc-1404",
+      "name": "TVP ABC",
+      "station_key": "tvp-abc",
+      "service_reference": "1:0:1:1404:5DC:13E:820000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "13E",
+      "frequency_mhz": 11488
+    },
+    {
       "id": "home-tv-3d75",
       "name": "HOME TV",
       "station_key": "home-tv",
@@ -21045,10 +21014,10 @@
       "frequency_mhz": 12207
     },
     {
-      "id": "planete-plus-aventure-24d5",
+      "id": "planete-plus-aventure-20db",
       "name": "PLANETE+AVENTURE",
       "station_key": "planete-plus-aventure",
-      "service_reference": "1:0:19:24D5:43C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:20DB:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -21060,10 +21029,10 @@
       "frequency_mhz": 12090
     },
     {
-      "id": "arte-2081",
+      "id": "arte-258f",
       "name": "ARTE",
       "station_key": "arte",
-      "service_reference": "1:0:19:2081:432:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:258F:448:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -21072,13 +21041,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11895
+      "frequency_mhz": 12324
     },
     {
-      "id": "toute-l-histoire-4282",
-      "name": "Toute L Histoire",
+      "id": "toute-l-histoire-24d1",
+      "name": "TOUTE L'HISTOIRE",
       "station_key": "toute-l-histoire",
-      "service_reference": "1:0:19:4282:446:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24D1:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -21090,10 +21059,10 @@
       "frequency_mhz": 12285
     },
     {
-      "id": "animaux-427e",
+      "id": "animaux-24b9",
       "name": "ANIMAUX",
       "station_key": "animaux",
-      "service_reference": "1:0:19:427E:446:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24B9:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -21105,10 +21074,10 @@
       "frequency_mhz": 12285
     },
     {
-      "id": "chasse-et-peche-428c",
+      "id": "chasse-et-peche-24bf",
       "name": "CHASSE ET PECHE",
       "station_key": "chasse-et-peche",
-      "service_reference": "1:0:19:428C:446:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24BF:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -21120,10 +21089,10 @@
       "frequency_mhz": 12285
     },
     {
-      "id": "seasons-4285",
-      "name": "Seasons",
+      "id": "seasons-24c0",
+      "name": "SEASONS",
       "station_key": "seasons",
-      "service_reference": "1:0:19:4285:446:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24C0:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -21270,9 +21239,9 @@
       "frequency_mhz": 10775
     },
     {
-      "id": "nuta-gold-3d76",
-      "name": "NUTA GOLD",
-      "station_key": "nuta-gold",
+      "id": "music-gold-3d76",
+      "name": "Music Gold",
+      "station_key": "music-gold",
       "service_reference": "1:0:1:3D76:2C88:13E:820000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -21285,9 +21254,9 @@
       "frequency_mhz": 10796
     },
     {
-      "id": "nuta-tv-3d77",
-      "name": "NUTA TV",
-      "station_key": "nuta-tv",
+      "id": "music-tv-3d77",
+      "name": "Music TV",
+      "station_key": "music-tv",
       "service_reference": "1:0:1:3D77:2C88:13E:820000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -22005,10 +21974,10 @@
       "frequency_mhz": 12402
     },
     {
-      "id": "rfm-tv-24d3",
+      "id": "rfm-tv-20d9",
       "name": "RFM TV",
       "station_key": "rfm-tv",
-      "service_reference": "1:0:19:24D3:43C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:20D9:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -22035,10 +22004,10 @@
       "frequency_mhz": 12090
     },
     {
-      "id": "melody-24cc",
+      "id": "melody-20df",
       "name": "MELODY",
       "station_key": "melody",
-      "service_reference": "1:0:19:24CC:43C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:20DF:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -26235,25 +26204,10 @@
       "frequency_mhz": 12422
     },
     {
-      "id": "klan-tv-4ea8",
-      "name": "Klan TV",
-      "station_key": "klan-tv",
+      "id": "ktv-zrenjanin-4ea8",
+      "name": "KTV Zrenjanin",
+      "station_key": "ktv-zrenjanin",
       "service_reference": "1:0:1:4EA8:CA6:3:EB0000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "23.5E",
-      "frequency_mhz": 12441
-    },
-    {
-      "id": "top-channel-4eaa",
-      "name": "Top Channel",
-      "station_key": "top-channel",
-      "service_reference": "1:0:1:4EAA:CA6:3:EB0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -27705,9 +27659,9 @@
       "frequency_mhz": 12441
     },
     {
-      "id": "turizam-4ea1",
-      "name": "Turizam",
-      "station_key": "turizam",
+      "id": "ztv-4ea1",
+      "name": "ZTV",
+      "station_key": "ztv",
       "service_reference": "1:0:1:4EA1:CA6:3:EB0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -28875,25 +28829,10 @@
       "frequency_mhz": 12285
     },
     {
-      "id": "1-plus-1-international-ses-1e5a",
-      "name": "1+1 International SES",
-      "station_key": "1-plus-1-international-ses",
+      "id": "pryamiy-1e5a",
+      "name": "/////PRYAMIY",
+      "station_key": "pryamiy",
       "service_reference": "1:0:16:1E5A:C9E:3:EB0000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "16",
-        "1",
-        "19"
-      ],
-      "satellite_position": "23.5E",
-      "frequency_mhz": 12285
-    },
-    {
-      "id": "1-plus-1-1e5b",
-      "name": "1+1",
-      "station_key": "1-plus-1",
-      "service_reference": "1:0:16:1E5B:C9E:3:EB0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -28909,6 +28848,21 @@
       "name": "WE-UKRAINE",
       "station_key": "we-ukraine",
       "service_reference": "1:0:16:1E5F:C9E:3:EB0000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "16",
+        "1",
+        "19"
+      ],
+      "satellite_position": "23.5E",
+      "frequency_mhz": 12285
+    },
+    {
+      "id": "we-ukraine-plus-1e5b",
+      "name": "WE-UKRAINE+",
+      "station_key": "we-ukraine-plus",
+      "service_reference": "1:0:16:1E5B:C9E:3:EB0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -29115,9 +29069,9 @@
       "frequency_mhz": 12285
     },
     {
-      "id": "тест11-b",
-      "name": "ТЕСТ11",
-      "station_key": "тест11",
+      "id": "суспільне-спорт-b",
+      "name": "Суспільне Спорт",
+      "station_key": "суспільне-спорт",
       "service_reference": "1:0:16:B:A:2C:EB0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -29373,13 +29327,13 @@
       "id": "test-4-18a0",
       "name": "Test 4",
       "station_key": "test-4",
-      "service_reference": "1:0:19:18A0:C97:3:EB0000:0:0:0:",
+      "service_reference": "1:0:16:18A0:C97:3:EB0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
-        "19",
+        "16",
         "1",
-        "16"
+        "19"
       ],
       "satellite_position": "23.5E",
       "frequency_mhz": 12148
@@ -29713,21 +29667,6 @@
       ],
       "satellite_position": "13E",
       "frequency_mhz": 11393
-    },
-    {
-      "id": "tvp-abc-1404",
-      "name": "TVP ABC",
-      "station_key": "tvp-abc",
-      "service_reference": "1:0:1:1404:5DC:13E:820000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "13E",
-      "frequency_mhz": 11488
     },
     {
       "id": "polsat-jim-jam-1cb7",
@@ -30120,9 +30059,9 @@
       "frequency_mhz": 12188
     },
     {
-      "id": "disney-channel-157c",
-      "name": "Disney Channel HD",
-      "station_key": "disney-channel",
+      "id": "disney-tv-157c",
+      "name": "DISNEY TV HD",
+      "station_key": "disney-tv",
       "service_reference": "1:0:19:157C:41F:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -30135,9 +30074,9 @@
       "frequency_mhz": 10802
     },
     {
-      "id": "disney-channel-austria-1586",
-      "name": "Disney Channel HD Austria",
-      "station_key": "disney-channel-austria",
+      "id": "disney-tv-austria-1586",
+      "name": "DISNEY TV HD Austria",
+      "station_key": "disney-tv-austria",
       "service_reference": "1:0:19:1586:41F:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -30210,10 +30149,10 @@
       "frequency_mhz": 11303
     },
     {
-      "id": "nickelodeon-24cd",
+      "id": "nickelodeon-20e2",
       "name": "NICKELODEON",
       "station_key": "nickelodeon",
-      "service_reference": "1:0:19:24CD:43C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:20E2:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -30270,10 +30209,10 @@
       "frequency_mhz": 12207
     },
     {
-      "id": "canal-j-428e",
-      "name": "Canal J",
+      "id": "canal-j-24c2",
+      "name": "CANAL J",
       "station_key": "canal-j",
-      "service_reference": "1:0:19:428E:446:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24C2:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -30285,10 +30224,10 @@
       "frequency_mhz": 12285
     },
     {
-      "id": "gulli-2083",
+      "id": "gulli-258e",
       "name": "GULLI",
       "station_key": "gulli",
-      "service_reference": "1:0:19:2083:432:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:258E:448:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -30297,13 +30236,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11895
+      "frequency_mhz": 12324
     },
     {
-      "id": "piwi-plus-24d2",
+      "id": "piwi-plus-20dc",
       "name": "PIWI+",
       "station_key": "piwi-plus",
-      "service_reference": "1:0:19:24D2:43C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:20DC:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -32012,9 +31951,9 @@
       "frequency_mhz": 12285
     },
     {
-      "id": "spider-man-1791",
-      "name": "Spider-Man HD",
-      "station_key": "spider-man",
+      "id": "skyanimationhd-1791",
+      "name": "SkyAnimationHD",
+      "station_key": "skyanimationhd",
       "service_reference": "1:0:19:1791:7EE:2:11A0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -32027,9 +31966,9 @@
       "frequency_mhz": 12285
     },
     {
-      "id": "sky-greats-ee7",
-      "name": "Sky Greats HD",
-      "station_key": "sky-greats",
+      "id": "favourites-ee7",
+      "name": "Favourites HD",
+      "station_key": "favourites",
       "service_reference": "1:0:19:EE7:7EE:2:11A0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -32042,9 +31981,9 @@
       "frequency_mhz": 12285
     },
     {
-      "id": "sky-action-177e",
-      "name": "Sky Action HD",
-      "station_key": "sky-action",
+      "id": "trasformershd-177e",
+      "name": "TrasformersHD",
+      "station_key": "trasformershd",
       "service_reference": "1:0:19:177E:7EE:2:11A0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -33799,9 +33738,9 @@
       "frequency_mhz": 11305
     },
     {
-      "id": "nick-spongebob-c78a",
-      "name": "Nick SpongeBob",
-      "station_key": "nick-spongebob",
+      "id": "nicktoons-c78a",
+      "name": "Nicktoons",
+      "station_key": "nicktoons",
       "service_reference": "1:0:1:C78A:815:2:11A0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -33859,9 +33798,9 @@
       "frequency_mhz": 11141
     },
     {
-      "id": "nickjrpeppa-c794",
-      "name": "NickJrPeppa",
-      "station_key": "nickjrpeppa",
+      "id": "nick-jr-too-c794",
+      "name": "Nick Jr. Too",
+      "station_key": "nick-jr-too",
       "service_reference": "1:0:1:C794:815:2:11A0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -33874,9 +33813,9 @@
       "frequency_mhz": 11141
     },
     {
-      "id": "nick-spongebob-83e",
-      "name": "Nick SpongeBob",
-      "station_key": "nick-spongebob",
+      "id": "nick-jr-too-83e",
+      "name": "Nick Jr. Too",
+      "station_key": "nick-jr-too",
       "service_reference": "1:0:1:83E:83D:2:11A0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -35192,21 +35131,6 @@
       ],
       "satellite_position": "28.2E",
       "frequency_mhz": 11265
-    },
-    {
-      "id": "faith-uk-c4d0",
-      "name": "Faith UK",
-      "station_key": "faith-uk",
-      "service_reference": "1:0:1:C4D0:811:2:11A0000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "28.2E",
-      "frequency_mhz": 11082
     },
     {
       "id": "faith-world-tv-d74f",
@@ -37326,9 +37250,9 @@
       "frequency_mhz": 11305
     },
     {
-      "id": "nickjrpeppa-840",
-      "name": "NickJrPeppa",
-      "station_key": "nickjrpeppa",
+      "id": "nicktoons-840",
+      "name": "Nicktoons",
+      "station_key": "nicktoons",
       "service_reference": "1:0:1:840:83D:2:11A0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -37721,6 +37645,21 @@
       ],
       "satellite_position": "28.2E",
       "frequency_mhz": 12266
+    },
+    {
+      "id": "faith-uk-c4d0",
+      "name": "Faith UK",
+      "station_key": "faith-uk",
+      "service_reference": "1:0:1:C4D0:811:2:11A0000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "28.2E",
+      "frequency_mhz": 11082
     },
     {
       "id": "50662-c5e6",
@@ -39174,10 +39113,10 @@
       "frequency_mhz": 11934
     },
     {
-      "id": "france-info-4290",
-      "name": "France Info:",
-      "station_key": "france-info",
-      "service_reference": "1:0:19:4290:446:1:C00000:0:0:0:",
+      "id": "franceinfo-2592",
+      "name": "FRANCEINFO:",
+      "station_key": "franceinfo",
+      "service_reference": "1:0:19:2592:448:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -39186,13 +39125,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12285
+      "frequency_mhz": 12324
     },
     {
-      "id": "bfm-tv-206d",
+      "id": "bfm-tv-1db4",
       "name": "BFM TV",
       "station_key": "bfm-tv",
-      "service_reference": "1:0:19:206D:432:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:1DB4:434:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -39201,7 +39140,7 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11895
+      "frequency_mhz": 11934
     },
     {
       "id": "la-chaine-meteo-2591",
@@ -39219,10 +39158,10 @@
       "frequency_mhz": 12324
     },
     {
-      "id": "24-horas-7738",
+      "id": "24-horas-759b",
       "name": "24 HORAS",
       "station_key": "24-horas",
-      "service_reference": "1:0:1:7738:416:1:C00000:0:0:0:",
+      "service_reference": "1:0:1:759B:422:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -39231,7 +39170,7 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11156
+      "frequency_mhz": 10847
     },
     {
       "id": "24h-2c8a",
@@ -39523,6 +39462,22 @@
       ],
       "satellite_position": "19.2E",
       "frequency_mhz": 10994
+    },
+    {
+      "id": "france-2-hdr-2016",
+      "name": "FRANCE 2 UHD HDR",
+      "station_key": "france-2-hdr",
+      "service_reference": "1:0:1F:2016:430:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1F",
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11856
     },
     {
       "id": "extasy-485",
@@ -39931,10 +39886,10 @@
       "frequency_mhz": 11758
     },
     {
-      "id": "dorcel-tv-24cf",
+      "id": "dorcel-tv-24d4",
       "name": "DORCEL TV",
       "station_key": "dorcel-tv",
-      "service_reference": "1:0:19:24CF:43C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24D4:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -39943,13 +39898,13 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12090
+      "frequency_mhz": 12285
     },
     {
-      "id": "dorcel-xxx-24ce",
+      "id": "dorcel-xxx-20d8",
       "name": "DORCEL XXX",
       "station_key": "dorcel-xxx",
-      "service_reference": "1:0:19:24CE:43C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:20D8:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -39976,10 +39931,10 @@
       "frequency_mhz": 12324
     },
     {
-      "id": "uniontv-258e",
+      "id": "uniontv-24ca",
       "name": "UNIONTV",
       "station_key": "uniontv",
-      "service_reference": "1:0:19:258E:448:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:24CA:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -39988,7 +39943,7 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12324
+      "frequency_mhz": 12285
     },
     {
       "id": "xxl-2338",
@@ -40006,10 +39961,10 @@
       "frequency_mhz": 12207
     },
     {
-      "id": "pink-x-271b",
+      "id": "pink-x-2649",
       "name": "PINK X",
       "station_key": "pink-x",
-      "service_reference": "1:0:19:271B:44C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:2649:44A:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -40018,7 +39973,7 @@
         "16"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12402
+      "frequency_mhz": 12363
     },
     {
       "id": "man-x-2719",
@@ -40666,6 +40621,21 @@
       "frequency_mhz": 11278
     },
     {
+      "id": "canal-plus-1-3d55",
+      "name": "CANAL+ 1 HD",
+      "station_key": "canal-plus-1",
+      "service_reference": "1:0:1:3D55:2C88:13E:820000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "13E",
+      "frequency_mhz": 10796
+    },
+    {
       "id": "canal-plus-1-3d87",
       "name": "CANAL+ 1 HD",
       "station_key": "canal-plus-1",
@@ -40769,36 +40739,6 @@
       ],
       "satellite_position": "13E",
       "frequency_mhz": 11278
-    },
-    {
-      "id": "canal-plus-seriale-3d57",
-      "name": "CANAL+ SERIALE HD",
-      "station_key": "canal-plus-seriale",
-      "service_reference": "1:0:1:3D57:2C88:13E:820000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "13E",
-      "frequency_mhz": 10796
-    },
-    {
-      "id": "canal-plus-seriale-3d89",
-      "name": "CANAL+ SERIALE HD",
-      "station_key": "canal-plus-seriale",
-      "service_reference": "1:0:1:3D89:2C88:13E:820000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "13E",
-      "frequency_mhz": 10796
     },
     {
       "id": "novela-tv-v1-423f",
@@ -41461,6 +41401,21 @@
       "frequency_mhz": 11411
     },
     {
+      "id": "tv-rachunek-1193",
+      "name": "TV RACHUNEK",
+      "station_key": "tv-rachunek",
+      "service_reference": "1:0:1:1193:2AF8:13E:820000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "13E",
+      "frequency_mhz": 10719
+    },
+    {
       "id": "data-118f",
       "name": "DATA",
       "station_key": "data",
@@ -41525,6 +41480,36 @@
       "name": "CANAL+ DOKUMENT HD",
       "station_key": "canal-plus-dokument",
       "service_reference": "1:0:1:3D8A:2C88:13E:820000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "13E",
+      "frequency_mhz": 10796
+    },
+    {
+      "id": "canal-plus-seriale-3d57",
+      "name": "CANAL+ SERIALE HD",
+      "station_key": "canal-plus-seriale",
+      "service_reference": "1:0:1:3D57:2C88:13E:820000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "13E",
+      "frequency_mhz": 10796
+    },
+    {
+      "id": "canal-plus-seriale-3d89",
+      "name": "CANAL+ SERIALE HD",
+      "station_key": "canal-plus-seriale",
+      "service_reference": "1:0:1:3D89:2C88:13E:820000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -43126,6 +43111,21 @@
       "frequency_mhz": 12635
     },
     {
+      "id": "no-name-d2",
+      "name": "No Name",
+      "station_key": "no-name",
+      "service_reference": "1:0:16:D2:25E4:D5:820000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "16",
+        "1",
+        "19"
+      ],
+      "satellite_position": "13E",
+      "frequency_mhz": 12654
+    },
+    {
       "id": "eon-3f4",
       "name": "EON",
       "station_key": "eon",
@@ -43184,81 +43184,6 @@
       ],
       "satellite_position": "13E",
       "frequency_mhz": 12635
-    },
-    {
-      "id": "karavan-tv-6bd",
-      "name": "Karavan TV",
-      "station_key": "karavan-tv",
-      "service_reference": "1:0:1:6BD:3138:13E:820000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "13E",
-      "frequency_mhz": 11034
-    },
-    {
-      "id": "milady-6ba",
-      "name": "Milady",
-      "station_key": "milady",
-      "service_reference": "1:0:1:6BA:3138:13E:820000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "13E",
-      "frequency_mhz": 11034
-    },
-    {
-      "id": "nataly-6bb",
-      "name": "Nataly",
-      "station_key": "nataly",
-      "service_reference": "1:0:1:6BB:3138:13E:820000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "13E",
-      "frequency_mhz": 11034
-    },
-    {
-      "id": "provence-6bc",
-      "name": "Provence",
-      "station_key": "provence",
-      "service_reference": "1:0:1:6BC:3138:13E:820000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "13E",
-      "frequency_mhz": 11034
-    },
-    {
-      "id": "eko-tv-6b9",
-      "name": "Eko TV",
-      "station_key": "eko-tv",
-      "service_reference": "1:0:1:6B9:3138:13E:820000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "13E",
-      "frequency_mhz": 11034
     },
     {
       "id": "cgtn-6aa",
@@ -43481,6 +43406,21 @@
         "1",
         "16",
         "19"
+      ],
+      "satellite_position": "13E",
+      "frequency_mhz": 12520
+    },
+    {
+      "id": "rudaw-2345",
+      "name": "Rudaw HD",
+      "station_key": "rudaw",
+      "service_reference": "1:0:19:2345:2328:13E:820000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
       ],
       "satellite_position": "13E",
       "frequency_mhz": 12520
@@ -44764,7 +44704,7 @@
       "id": "service-ip-mac-notification-320",
       "name": "SERVICE IP/MAC NOTIFICATION",
       "station_key": "service-ip-mac-notification",
-      "service_reference": "1:0:1:320:3E9:1:820000:0:0:0:",
+      "service_reference": "1:0:1:320:3E8:1:822BD3:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -44776,10 +44716,10 @@
       "frequency_mhz": 11219
     },
     {
-      "id": "dn1-sgb-hvs1-3e9",
-      "name": "dn1-sgb-HVS1",
-      "station_key": "dn1-sgb-hvs1",
-      "service_reference": "1:0:C:3E9:3E9:1:820000:0:0:0:",
+      "id": "dn1-sgp-basic-3e8",
+      "name": "dn1-sgp-BASIC",
+      "station_key": "dn1-sgp-basic",
+      "service_reference": "1:0:C:3E8:3E8:1:822BD3:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -44807,9 +44747,9 @@
       "frequency_mhz": 11316
     },
     {
-      "id": "basicdr-bck-1",
-      "name": "BasicDR-bck",
-      "station_key": "basicdr-bck",
+      "id": "basicdr-1",
+      "name": "BasicDR",
+      "station_key": "basicdr",
       "service_reference": "1:0:C:1:BB8:1:820000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -46659,9 +46599,9 @@
       "frequency_mhz": 12110
     },
     {
-      "id": "disney-channel-701",
-      "name": "Disney Channel",
-      "station_key": "disney-channel",
+      "id": "disney-tv-701",
+      "name": "DISNEY TV",
+      "station_key": "disney-tv",
       "service_reference": "1:0:1:701:5:85:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -46687,6 +46627,21 @@
       ],
       "satellite_position": "19.2E",
       "frequency_mhz": 12188
+    },
+    {
+      "id": "euronews-german-7a7a",
+      "name": "EURONEWS GERMAN SD",
+      "station_key": "euronews-german",
+      "service_reference": "1:0:1:7A7A:410:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11068
     },
     {
       "id": "welt-445f",
@@ -47439,6 +47394,21 @@
       "frequency_mhz": 11671
     },
     {
+      "id": "prosieben-austria-14b5",
+      "name": "ProSieben HD AUSTRIA",
+      "station_key": "prosieben-austria",
+      "service_reference": "1:0:19:14B5:407:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11671
+    },
+    {
       "id": "prosieben-austria-4e22",
       "name": "ProSieben Austria",
       "station_key": "prosieben-austria",
@@ -47467,6 +47437,21 @@
       ],
       "satellite_position": "19.2E",
       "frequency_mhz": 12226
+    },
+    {
+      "id": "sat-1-austria-14b4",
+      "name": "SAT.1 HD AUSTRIA",
+      "station_key": "sat-1-austria",
+      "service_reference": "1:0:19:14B4:407:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11671
     },
     {
       "id": "sat-1-a-4e25",
@@ -47679,10 +47664,10 @@
       "frequency_mhz": 11244
     },
     {
-      "id": "f3-alpes-22db",
+      "id": "f3-alpes-1c21",
       "name": "F3 ALPES",
       "station_key": "f3-alpes",
-      "service_reference": "1:0:1:22DB:434:1:C00000:0:0:0:",
+      "service_reference": "1:0:1:1C21:430:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -47691,13 +47676,13 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11934
+      "frequency_mhz": 11856
     },
     {
-      "id": "f3-alsace-22d1",
+      "id": "f3-alsace-2581",
       "name": "F3 ALSACE",
       "station_key": "f3-alsace",
-      "service_reference": "1:0:1:22D1:434:1:C00000:0:0:0:",
+      "service_reference": "1:0:1:2581:448:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -47706,13 +47691,13 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11934
+      "frequency_mhz": 12324
     },
     {
-      "id": "f3-aquitaine-207b",
+      "id": "f3-aquitaine-20d3",
       "name": "F3 AQUITAINE",
       "station_key": "f3-aquitaine",
-      "service_reference": "1:0:1:207B:432:1:C00000:0:0:0:",
+      "service_reference": "1:0:1:20D3:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -47721,7 +47706,7 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11895
+      "frequency_mhz": 12090
     },
     {
       "id": "f3-auvergne-24c9",
@@ -47737,21 +47722,6 @@
       ],
       "satellite_position": "19.2E",
       "frequency_mhz": 12090
-    },
-    {
-      "id": "f3-normandie-b-232f",
-      "name": "F3 NORMANDIE B",
-      "station_key": "f3-normandie-b",
-      "service_reference": "1:0:1:232F:442:1:C00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "19.2E",
-      "frequency_mhz": 12207
     },
     {
       "id": "f3-bourgogne-22da",
@@ -47784,10 +47754,10 @@
       "frequency_mhz": 11856
     },
     {
-      "id": "f3-centre-22e0",
+      "id": "f3-centre-20d2",
       "name": "F3 CENTRE",
       "station_key": "f3-centre",
-      "service_reference": "1:0:1:22E0:434:1:C00000:0:0:0:",
+      "service_reference": "1:0:1:20D2:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -47796,13 +47766,13 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11934
+      "frequency_mhz": 12090
     },
     {
-      "id": "f3-champ-ardenne-22cf",
+      "id": "f3-champ-ardenne-24ce",
       "name": "F3 CHAMP ARDENNE",
       "station_key": "f3-champ-ardenne",
-      "service_reference": "1:0:1:22CF:434:1:C00000:0:0:0:",
+      "service_reference": "1:0:1:24CE:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -47811,7 +47781,7 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11934
+      "frequency_mhz": 12285
     },
     {
       "id": "f3-corseviastella-2270",
@@ -47829,10 +47799,10 @@
       "frequency_mhz": 12012
     },
     {
-      "id": "f3-cote-d-azur-22e1",
+      "id": "f3-cote-d-azur-2586",
       "name": "F3 COTE D'AZUR",
       "station_key": "f3-cote-d-azur",
-      "service_reference": "1:0:1:22E1:434:1:C00000:0:0:0:",
+      "service_reference": "1:0:1:2586:448:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -47841,28 +47811,13 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11934
+      "frequency_mhz": 12324
     },
     {
       "id": "f3-franche-comte-22d9",
       "name": "F3 FRANCHE COMTE",
       "station_key": "f3-franche-comte",
       "service_reference": "1:0:1:22D9:434:1:C00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "19.2E",
-      "frequency_mhz": 11934
-    },
-    {
-      "id": "f3-normandie-h-22d0",
-      "name": "F3 NORMANDIE H",
-      "station_key": "f3-normandie-h",
-      "service_reference": "1:0:1:22D0:434:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -47889,10 +47844,10 @@
       "frequency_mhz": 12168
     },
     {
-      "id": "f3-limousin-22dc",
+      "id": "f3-limousin-20d4",
       "name": "F3 LIMOUSIN",
       "station_key": "f3-limousin",
-      "service_reference": "1:0:1:22DC:434:1:C00000:0:0:0:",
+      "service_reference": "1:0:1:20D4:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -47901,13 +47856,13 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11934
+      "frequency_mhz": 12090
     },
     {
-      "id": "f3-lorraine-22dd",
+      "id": "f3-lorraine-24cf",
       "name": "F3 LORRAINE",
       "station_key": "f3-lorraine",
-      "service_reference": "1:0:1:22DD:434:1:C00000:0:0:0:",
+      "service_reference": "1:0:1:24CF:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -47916,7 +47871,7 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11934
+      "frequency_mhz": 12285
     },
     {
       "id": "f3-midi-pyrenees-22d2",
@@ -47934,10 +47889,10 @@
       "frequency_mhz": 11934
     },
     {
-      "id": "f3-nord-246a",
-      "name": "F3 NORD",
-      "station_key": "f3-nord",
-      "service_reference": "1:0:1:246A:440:1:C00000:0:0:0:",
+      "id": "f3-noa-2585",
+      "name": "F3 NOA",
+      "station_key": "f3-noa",
+      "service_reference": "1:0:1:2585:448:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -47946,13 +47901,13 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 12168
+      "frequency_mhz": 12324
     },
     {
-      "id": "f3-paris-idf-22ca",
-      "name": "F3 PARIS IDF",
-      "station_key": "f3-paris-idf",
-      "service_reference": "1:0:1:22CA:434:1:C00000:0:0:0:",
+      "id": "f3-nord-20d1",
+      "name": "F3 NORD",
+      "station_key": "f3-nord",
+      "service_reference": "1:0:1:20D1:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -47961,7 +47916,67 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11934
+      "frequency_mhz": 12090
+    },
+    {
+      "id": "f3-normandie-b-2587",
+      "name": "F3 NORMANDIE B",
+      "station_key": "f3-normandie-b",
+      "service_reference": "1:0:1:2587:448:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 12324
+    },
+    {
+      "id": "f3-normandie-h-24cc",
+      "name": "F3 NORMANDIE H",
+      "station_key": "f3-normandie-h",
+      "service_reference": "1:0:1:24CC:446:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 12285
+    },
+    {
+      "id": "f3-paris-idf-2721",
+      "name": "F3 PARIS IDF",
+      "station_key": "f3-paris-idf",
+      "service_reference": "1:0:1:2721:44C:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 12402
+    },
+    {
+      "id": "f3-pays-de-la-loire-2722",
+      "name": "F3 PAYS DE LA LOIRE",
+      "station_key": "f3-pays-de-la-loire",
+      "service_reference": "1:0:1:2722:44C:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 12402
     },
     {
       "id": "f3-picardie-22c9",
@@ -47979,25 +47994,10 @@
       "frequency_mhz": 11934
     },
     {
-      "id": "f3-pays-de-la-loire-2333",
-      "name": "F3 PAYS DE LA LOIRE",
-      "station_key": "f3-pays-de-la-loire",
-      "service_reference": "1:0:1:2333:442:1:C00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "19.2E",
-      "frequency_mhz": 12207
-    },
-    {
-      "id": "f3-poitou-charent-22cc",
+      "id": "f3-poitou-charent-271f",
       "name": "F3 POITOU CHARENT",
       "station_key": "f3-poitou-charent",
-      "service_reference": "1:0:1:22CC:434:1:C00000:0:0:0:",
+      "service_reference": "1:0:1:271F:44C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -48006,7 +48006,7 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 11934
+      "frequency_mhz": 12402
     },
     {
       "id": "f3-provence-alpes-24bd",
@@ -48037,21 +48037,6 @@
       ],
       "satellite_position": "19.2E",
       "frequency_mhz": 12168
-    },
-    {
-      "id": "f3-noa-22df",
-      "name": "F3 NOA",
-      "station_key": "f3-noa",
-      "service_reference": "1:0:1:22DF:434:1:C00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "19.2E",
-      "frequency_mhz": 11934
     },
     {
       "id": "canal-plus-2261",
@@ -48210,10 +48195,10 @@
       "frequency_mhz": 12363
     },
     {
-      "id": "histoire-428d",
-      "name": "Histoire",
-      "station_key": "histoire",
-      "service_reference": "1:0:19:428D:446:1:C00000:0:0:0:",
+      "id": "histoire-tv-24c1",
+      "name": "HISTOIRE TV",
+      "station_key": "histoire-tv",
+      "service_reference": "1:0:19:24C1:446:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -48225,10 +48210,10 @@
       "frequency_mhz": 12285
     },
     {
-      "id": "tv-breizh-24d4",
+      "id": "tv-breizh-20da",
       "name": "TV BREIZH",
       "station_key": "tv-breizh",
-      "service_reference": "1:0:19:24D4:43C:1:C00000:0:0:0:",
+      "service_reference": "1:0:19:20DA:43C:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -48397,6 +48382,186 @@
       ],
       "satellite_position": "19.2E",
       "frequency_mhz": 12363
+    },
+    {
+      "id": "arte-2081",
+      "name": "ARTE",
+      "station_key": "arte",
+      "service_reference": "1:0:19:2081:432:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11895
+    },
+    {
+      "id": "bfm-tv-206d",
+      "name": "BFM TV",
+      "station_key": "bfm-tv",
+      "service_reference": "1:0:19:206D:432:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11895
+    },
+    {
+      "id": "canal-plus-grand-ecran-207a",
+      "name": "CANAL+GRAND ECRAN",
+      "station_key": "canal-plus-grand-ecran",
+      "service_reference": "1:0:19:207A:432:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11895
+    },
+    {
+      "id": "canal-plus-live-6-207e",
+      "name": "CANAL+LIVE 6",
+      "station_key": "canal-plus-live-6",
+      "service_reference": "1:0:19:207E:432:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11895
+    },
+    {
+      "id": "canal-plus-live-7-2071",
+      "name": "CANAL+LIVE 7",
+      "station_key": "canal-plus-live-7",
+      "service_reference": "1:0:19:2071:432:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11895
+    },
+    {
+      "id": "canal-plus-live-8-2072",
+      "name": "CANAL+LIVE 8",
+      "station_key": "canal-plus-live-8",
+      "service_reference": "1:0:19:2072:432:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11895
+    },
+    {
+      "id": "canal-plus-live-9-2073",
+      "name": "CANAL+LIVE 9",
+      "station_key": "canal-plus-live-9",
+      "service_reference": "1:0:19:2073:432:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11895
+    },
+    {
+      "id": "canal-plus-live-10-207c",
+      "name": "CANAL+LIVE 10",
+      "station_key": "canal-plus-live-10",
+      "service_reference": "1:0:19:207C:432:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11895
+    },
+    {
+      "id": "f3-aquitaine-207b",
+      "name": "F3 AQUITAINE",
+      "station_key": "f3-aquitaine",
+      "service_reference": "1:0:1:207B:432:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11895
+    },
+    {
+      "id": "gulli-2083",
+      "name": "GULLI",
+      "station_key": "gulli",
+      "service_reference": "1:0:19:2083:432:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11895
+    },
+    {
+      "id": "l-equipe-2076",
+      "name": "L'EQUIPE",
+      "station_key": "l-equipe",
+      "service_reference": "1:0:19:2076:432:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11895
+    },
+    {
+      "id": "rmc-story-2075",
+      "name": "RMC STORY",
+      "station_key": "rmc-story",
+      "service_reference": "1:0:19:2075:432:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11895
     },
     {
       "id": "m-plus-estrenos-76c0",
@@ -49074,10 +49239,10 @@
       "frequency_mhz": 10788
     },
     {
-      "id": "test-m-baloncesto-3-7599",
-      "name": "TEST M Baloncesto 3",
-      "station_key": "test-m-baloncesto-3",
-      "service_reference": "1:0:1:7599:422:1:C00000:0:0:0:",
+      "id": "old-24-horas-7738",
+      "name": "OLD 24 HORAS",
+      "station_key": "old-24-horas",
+      "service_reference": "1:0:1:7738:416:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -49086,7 +49251,22 @@
         "19"
       ],
       "satellite_position": "19.2E",
-      "frequency_mhz": 10847
+      "frequency_mhz": 11156
+    },
+    {
+      "id": "old-canal-sur-a-7729",
+      "name": "OLD CANAL SUR A.",
+      "station_key": "old-canal-sur-a",
+      "service_reference": "1:0:1:7729:416:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 11156
     },
     {
       "id": "test-ra-7596",
@@ -50079,21 +50259,6 @@
       "frequency_mhz": 12604
     },
     {
-      "id": "sexy-girls-tv-6f79",
-      "name": "Sexy Girls TV",
-      "station_key": "sexy-girls-tv",
-      "service_reference": "1:0:1:6F79:457:1:C00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "19.2E",
-      "frequency_mhz": 12604
-    },
-    {
       "id": "ses-lcn2-1ee7",
       "name": "SES-LCN2",
       "station_key": "ses-lcn2",
@@ -50218,6 +50383,21 @@
       "name": "Sex-Kontakte",
       "station_key": "sex-kontakte",
       "service_reference": "1:0:1:1C87:457:1:C00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "19.2E",
+      "frequency_mhz": 12604
+    },
+    {
+      "id": "sexy-girls-tv-6f79",
+      "name": "Sexy Girls TV",
+      "station_key": "sexy-girls-tv",
+      "service_reference": "1:0:1:6F79:457:1:C00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -50964,21 +51144,6 @@
       "frequency_mhz": 10804
     },
     {
-      "id": "star-movies-116c",
-      "name": "STAR Movies",
-      "station_key": "star-movies",
-      "service_reference": "1:0:16:116C:50DC:16E:A00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "16",
-        "1",
-        "19"
-      ],
-      "satellite_position": "16E",
-      "frequency_mhz": 10845
-    },
-    {
       "id": "eurofilm-870",
       "name": "EuroFilm",
       "station_key": "eurofilm",
@@ -50992,36 +51157,6 @@
       ],
       "satellite_position": "16E",
       "frequency_mhz": 10804
-    },
-    {
-      "id": "star-3fe",
-      "name": "STAR",
-      "station_key": "star",
-      "service_reference": "1:0:16:3FE:51A4:16E:A00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "16",
-        "1",
-        "19"
-      ],
-      "satellite_position": "16E",
-      "frequency_mhz": 10887
-    },
-    {
-      "id": "star-life-402",
-      "name": "STAR Life",
-      "station_key": "star-life",
-      "service_reference": "1:0:16:402:51A4:16E:A00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "16",
-        "1",
-        "19"
-      ],
-      "satellite_position": "16E",
-      "frequency_mhz": 10887
     },
     {
       "id": "top-channel-604",
@@ -51265,19 +51400,34 @@
       "frequency_mhz": 10887
     },
     {
-      "id": "24kitchen-3fd",
-      "name": "24Kitchen",
-      "station_key": "24kitchen",
-      "service_reference": "1:0:16:3FD:51A4:16E:A00000:0:0:0:",
+      "id": "big-brother-vip-1-1432",
+      "name": "Big Brother VIP 1",
+      "station_key": "big-brother-vip-1",
+      "service_reference": "1:0:19:1432:4F4C:16E:A00000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
-        "16",
+        "19",
         "1",
-        "19"
+        "16"
       ],
       "satellite_position": "16E",
-      "frequency_mhz": 10887
+      "frequency_mhz": 10762
+    },
+    {
+      "id": "big-brother-vip-2-1450",
+      "name": "Big Brother VIP 2",
+      "station_key": "big-brother-vip-2",
+      "service_reference": "1:0:19:1450:4F4C:16E:A00000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "16E",
+      "frequency_mhz": 10762
     },
     {
       "id": "bb-vip-kosova-1-13f6",
@@ -51305,21 +51455,6 @@
         "19",
         "1",
         "16"
-      ],
-      "satellite_position": "16E",
-      "frequency_mhz": 10887
-    },
-    {
-      "id": "nat-geo-56e",
-      "name": "Nat Geo",
-      "station_key": "nat-geo",
-      "service_reference": "1:0:16:56E:51A4:16E:A00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "16",
-        "1",
-        "19"
       ],
       "satellite_position": "16E",
       "frequency_mhz": 10887
@@ -57293,21 +57428,6 @@
       "frequency_mhz": 11471
     },
     {
-      "id": "viasat-nature-44d",
-      "name": "Viasat Nature SD",
-      "station_key": "viasat-nature",
-      "service_reference": "1:0:16:44D:526C:16E:A00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "16",
-        "1",
-        "19"
-      ],
-      "satellite_position": "16E",
-      "frequency_mhz": 10928
-    },
-    {
       "id": "viasat-explore-454",
       "name": "Viasat Explore HD",
       "station_key": "viasat-explore",
@@ -57323,21 +57443,6 @@
       "frequency_mhz": 10928
     },
     {
-      "id": "viasat-explore-44e",
-      "name": "Viasat Explore SD",
-      "station_key": "viasat-explore",
-      "service_reference": "1:0:16:44E:526C:16E:A00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "16",
-        "1",
-        "19"
-      ],
-      "satellite_position": "16E",
-      "frequency_mhz": 10928
-    },
-    {
       "id": "viasat-history-452",
       "name": "Viasat History HD",
       "station_key": "viasat-history",
@@ -57348,21 +57453,6 @@
         "19",
         "1",
         "16"
-      ],
-      "satellite_position": "16E",
-      "frequency_mhz": 10928
-    },
-    {
-      "id": "viasat-history-44f",
-      "name": "Viasat History SD",
-      "station_key": "viasat-history",
-      "service_reference": "1:0:16:44F:526C:16E:A00000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "16",
-        "1",
-        "19"
       ],
       "satellite_position": "16E",
       "frequency_mhz": 10928
@@ -62691,6 +62781,21 @@
       "frequency_mhz": 12303
     },
     {
+      "id": "telereporter-7d2",
+      "name": "TELEREPORTER",
+      "station_key": "telereporter",
+      "service_reference": "1:0:1:7D2:20E1:217C:5A0000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "9E",
+      "frequency_mhz": 12226
+    },
+    {
       "id": "telecity-lombardia-7d3",
       "name": "TELECITY LOMBARDIA",
       "station_key": "telecity-lombardia",
@@ -62827,7 +62932,7 @@
     },
     {
       "id": "telecolor-7dc",
-      "name": "TELECOLOR HD.",
+      "name": "TELECOLOR HD",
       "station_key": "telecolor",
       "service_reference": "1:0:19:7DC:20E1:217C:5A0000:0:0:0:",
       "provider_group": "skylink-sk",
@@ -62901,10 +63006,55 @@
       "frequency_mhz": 12226
     },
     {
+      "id": "trs-7e1",
+      "name": "TRS",
+      "station_key": "trs",
+      "service_reference": "1:0:1:7E1:20E1:217C:5A0000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "9E",
+      "frequency_mhz": 12226
+    },
+    {
+      "id": "cr1-7e2",
+      "name": "CR1",
+      "station_key": "cr1",
+      "service_reference": "1:0:19:7E2:20E1:217C:5A0000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "19",
+        "1",
+        "16"
+      ],
+      "satellite_position": "9E",
+      "frequency_mhz": 12226
+    },
+    {
       "id": "dtv1-7e3",
       "name": "DTV1",
       "station_key": "dtv1",
       "service_reference": "1:0:1:7E3:20E1:217C:5A0000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "9E",
+      "frequency_mhz": 12226
+    },
+    {
+      "id": "italia-8-prestige-7e4",
+      "name": "ITALIA 8 PRESTIGE",
+      "station_key": "italia-8-prestige",
+      "service_reference": "1:0:1:7E4:20E1:217C:5A0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -63456,9 +63606,9 @@
       "frequency_mhz": 12466
     },
     {
-      "id": "telestense-12c9",
-      "name": "Telestense",
-      "station_key": "telestense",
+      "id": "telestense-gold-12c9",
+      "name": "TELESTENSE GOLD",
+      "station_key": "telestense-gold",
       "service_reference": "1:0:1:12C9:48E1:217C:5A0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
@@ -63550,21 +63700,6 @@
       "name": "E TV RETE 7",
       "station_key": "e-tv-rete-7",
       "service_reference": "1:0:1:12D1:48E1:217C:5A0000:0:0:0:",
-      "provider_group": "skylink-sk",
-      "delivery": "satellite",
-      "variant_types": [
-        "1",
-        "16",
-        "19"
-      ],
-      "satellite_position": "9E",
-      "frequency_mhz": 12466
-    },
-    {
-      "id": "telestense-12d2",
-      "name": "Telestense",
-      "station_key": "telestense",
-      "service_reference": "1:0:1:12D2:48E1:217C:5A0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
@@ -64300,13 +64435,13 @@
       "id": "infomedianews-1b5e",
       "name": "InfoMediaNews",
       "station_key": "infomedianews",
-      "service_reference": "1:0:19:1B5E:70E1:217C:5A0000:0:0:0:",
+      "service_reference": "1:0:1:1B5E:70E1:217C:5A0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
-        "19",
         "1",
-        "16"
+        "16",
+        "19"
       ],
       "satellite_position": "9E",
       "frequency_mhz": 12380
@@ -64405,13 +64540,13 @@
       "id": "trsp-1b6a",
       "name": "TRSP",
       "station_key": "trsp",
-      "service_reference": "1:0:1:1B6A:70E1:217C:5A0000:0:0:0:",
+      "service_reference": "1:0:19:1B6A:70E1:217C:5A0000:0:0:0:",
       "provider_group": "skylink-sk",
       "delivery": "satellite",
       "variant_types": [
+        "19",
         "1",
-        "16",
-        "19"
+        "16"
       ],
       "satellite_position": "9E",
       "frequency_mhz": 12380
@@ -65718,6 +65853,36 @@
       "variant_types": [
         "16",
         "1",
+        "19"
+      ],
+      "satellite_position": "9E",
+      "frequency_mhz": 12015
+    },
+    {
+      "id": "11000-2af8",
+      "name": "11000",
+      "station_key": "11000",
+      "service_reference": "1:0:1:2AF8:1964:9C:5A0000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
+        "19"
+      ],
+      "satellite_position": "9E",
+      "frequency_mhz": 12015
+    },
+    {
+      "id": "65534-fffe",
+      "name": "65534",
+      "station_key": "65534",
+      "service_reference": "1:0:1:FFFE:1964:9C:5A0000:0:0:0:",
+      "provider_group": "skylink-sk",
+      "delivery": "satellite",
+      "variant_types": [
+        "1",
+        "16",
         "19"
       ],
       "satellite_position": "9E",
