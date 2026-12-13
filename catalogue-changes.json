@@ -3,6 +3,971 @@
   "events": [
     {
       "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "SkySp DartsHD",
+      "old_name": "SkySp F1 HD",
+      "reference": "1:0:19:106A:7ED:2:11A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "TravelXP 4K",
+      "old_name": "TRAVELXP 4K",
+      "reference": "1:0:1F:11FB:2B5C:13E:820000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "JOYN MEDIATHEK Austria",
+      "old_name": "4mediathek",
+      "reference": "1:0:19:14B9:407:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "Sky Fast HD",
+      "old_name": "TrasformersHD",
+      "reference": "1:0:19:177E:7EE:2:11A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "SkySp Darts",
+      "old_name": "SkySp F1",
+      "reference": "1:0:1:18A2:7E7:2:11A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "SkySpDartsUHD",
+      "old_name": "SkySpF1 UHD",
+      "reference": "1:0:1F:264A:7F0:2:11A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "SkySpDartsUHD",
+      "old_name": "SkySpF1 UHD",
+      "reference": "1:0:1F:2654:7F0:2:11A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "Vision plus",
+      "old_name": "FilmBox Hits",
+      "reference": "1:0:1:4ED3:C9F:3:EB0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "NIT_TEST",
+      "old_name": "NIT test",
+      "reference": "1:0:1:504B:C9F:3:EB0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "SkySp Darts",
+      "old_name": "SkySp F1",
+      "reference": "1:0:1:51B:7E7:2:11A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ VAMOS 3.",
+      "old_name": "M+ VAMOS 3",
+      "reference": "1:0:1:7468:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "NOVA.",
+      "old_name": "NOVA",
+      "reference": "1:0:1:7469:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "IBERALIA TV.",
+      "old_name": "IBERALIA TV",
+      "reference": "1:0:1:746A:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "Disney Channel.",
+      "old_name": "Disney Channel",
+      "reference": "1:0:1:746B:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ ACCIÓN.",
+      "old_name": "M+ ACCIÓN",
+      "reference": "1:0:1:746C:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ COMEDIA.",
+      "old_name": "M+ COMEDIA",
+      "reference": "1:0:1:746D:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ DRAMA.",
+      "old_name": "M+ DRAMA",
+      "reference": "1:0:1:746E:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "STAR Channel.",
+      "old_name": "STAR Channel",
+      "reference": "1:0:1:746F:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ Documentales.",
+      "old_name": "M+ Documentales",
+      "reference": "1:0:1:7471:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "NAT GEO WILD.",
+      "old_name": "NAT GEO WILD",
+      "reference": "1:0:1:7472:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "ARAGON TV INT.",
+      "old_name": "ARAGON TV INT",
+      "reference": "1:0:1:7473:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "LA 2.",
+      "old_name": "LA 2",
+      "reference": "1:0:1:7474:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "AXN.",
+      "old_name": "AXN",
+      "reference": "1:0:1:7477:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ Originales.",
+      "old_name": "M+ Originales",
+      "reference": "1:0:1:7478:3F0:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "TEST TP 42",
+      "old_name": "DAZN MOTO GP",
+      "reference": "1:0:1:7569:412:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "NOVA",
+      "old_name": "NOVA.",
+      "reference": "1:0:1:75F9:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ VAMOS 3",
+      "old_name": "M+ VAMOS 3.",
+      "reference": "1:0:1:75FA:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ Originales",
+      "old_name": "M+ Originales.",
+      "reference": "1:0:1:75FE:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "AXN",
+      "old_name": "AXN.",
+      "reference": "1:0:1:75FF:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "ARAGON TV INT",
+      "old_name": "ARAGON TV INT.",
+      "reference": "1:0:1:7600:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "LA 2",
+      "old_name": "LA 2.",
+      "reference": "1:0:1:7601:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "STAR Channel",
+      "old_name": "STAR Channel.",
+      "reference": "1:0:1:7602:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ DRAMA",
+      "old_name": "M+ DRAMA.",
+      "reference": "1:0:1:7604:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "Disney Channel",
+      "old_name": "Disney Channel.",
+      "reference": "1:0:1:7606:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ ACCIÓN",
+      "old_name": "M+ ACCIÓN.",
+      "reference": "1:0:1:7607:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "NAT GEO WILD",
+      "old_name": "NAT GEO WILD.",
+      "reference": "1:0:1:7608:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "IBERALIA TV",
+      "old_name": "IBERALIA TV.",
+      "reference": "1:0:1:760A:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ COMEDIA",
+      "old_name": "M+ COMEDIA.",
+      "reference": "1:0:1:760B:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ Documentales",
+      "old_name": "M+ Documentales.",
+      "reference": "1:0:1:760E:3F6:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+LCAMPEON14",
+      "old_name": "TEST TXP60",
+      "reference": "1:0:1:7798:424:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ GOLF HD",
+      "old_name": "M+ GOLF HD.",
+      "reference": "1:0:19:7853:3F8:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "CAZAyPESCA HD",
+      "old_name": "CAZAyPESCA HD.",
+      "reference": "1:0:19:7854:3F8:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+DEPORTESHD",
+      "old_name": "M+DEPORTESHD.",
+      "reference": "1:0:19:7855:3F8:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+LCAMPEONES",
+      "old_name": "M+LCAMPEONES.",
+      "reference": "1:0:19:7856:3F8:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ VAMOS 3 HD",
+      "old_name": "M+ VAMOS 3 HD.",
+      "reference": "1:0:19:7857:3F8:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ HITS HD",
+      "old_name": "M+ HITS HD.",
+      "reference": "1:0:19:7859:3F8:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ CLÁSICOS HD",
+      "old_name": "M+ CLÁSICOS HD.",
+      "reference": "1:0:19:785E:3F8:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+Documentales HD",
+      "old_name": "M+Documentales HD.",
+      "reference": "1:0:19:785F:3F8:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+LCAMPEON15",
+      "old_name": "TEST 4 TXP 44",
+      "reference": "1:0:1:7882:414:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+LCAMPEON18",
+      "old_name": "TEST 6 TXP 44",
+      "reference": "1:0:1:7884:414:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+LCAMPEON16",
+      "old_name": "TEST 2 TXP 44",
+      "reference": "1:0:1:788C:414:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+LCAMPEON19",
+      "old_name": "TEST 1 TXP 44",
+      "reference": "1:0:1:788D:414:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+LCAMPEON17",
+      "old_name": "TEST 5 TXP 44",
+      "reference": "1:0:1:7894:414:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+LCAMPEONES.",
+      "old_name": "M+LCAMPEONES",
+      "reference": "1:0:19:78B4:3EC:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ VAMOS 3 HD.",
+      "old_name": "M+ VAMOS 3 HD",
+      "reference": "1:0:19:78B5:3EC:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ HITS HD.",
+      "old_name": "M+ HITS HD",
+      "reference": "1:0:19:78B6:3EC:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ GOLF HD.",
+      "old_name": "M+ GOLF HD",
+      "reference": "1:0:19:78B7:3EC:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "CAZAyPESCA HD.",
+      "old_name": "CAZAyPESCA HD",
+      "reference": "1:0:19:78B8:3EC:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+Documentales HD.",
+      "old_name": "M+Documentales HD",
+      "reference": "1:0:19:78BE:3EC:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+ CLÁSICOS HD.",
+      "old_name": "M+ CLÁSICOS HD",
+      "reference": "1:0:19:78BF:3EC:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "M+DEPORTESHD.",
+      "old_name": "M+DEPORTESHD",
+      "reference": "1:0:19:78C0:3EC:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "TELECOLOR HD.",
+      "old_name": "TELECOLOR HD",
+      "reference": "1:0:19:7DC:20E1:217C:5A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "EQUIDIA PRO 1 HD",
+      "old_name": "Equidia PRO 1 HD",
+      "reference": "1:0:19:830:22C4:13E:820000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "EQUIDIA PRO 2 HD",
+      "old_name": "Equidia PRO 2 HD",
+      "reference": "1:0:19:831:22C4:13E:820000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "Great! Mystery",
+      "old_name": "Great!Christmas",
+      "reference": "1:0:1:D043:83E:2:11A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "SkySp DartsHD",
+      "old_name": "SkySp F1 HD",
+      "reference": "1:0:19:EFB:7E5:2:11A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "SkySp DartsHD",
+      "old_name": "SkySp F1 HD",
+      "reference": "1:0:19:EFC:7E5:2:11A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "TELEGENOVA",
+      "old_name": "TEGENOVA",
+      "reference": "1:0:1:FA5:40E1:217C:5A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "renamed",
+      "name": "TELECOLOR.",
+      "old_name": "TELECOLOR",
+      "reference": "1:0:19:FA8:40E1:217C:5A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "TELESTENSE GOLD",
+      "reference": "1:0:1:12D2:48E1:217C:5A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "Test 5",
+      "reference": "1:0:16:18A1:C97:3:EB0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "TELEMAX",
+      "reference": "1:0:19:1B5D:70E1:217C:5A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "RADIOBRESCIA - La Leonessa",
+      "reference": "1:0:1:1C2A:384:110:5A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "ITCHANNEL",
+      "reference": "1:0:16:1E:204:1D:5A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "SERVICE IP/MAC NOTIFICATION",
+      "reference": "1:0:1:320:3E9:1:820000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "SERVICE IP/MAC NOTIFICATION",
+      "reference": "1:0:1:320:3EB:1:820000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "dn1-sgb-HVS1",
+      "reference": "1:0:C:3E9:3E9:1:820000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "dn1-sgb-HVS-3",
+      "reference": "1:0:C:3EB:3EB:1:820000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "TELEREPORTER",
+      "reference": "1:0:1:3F8:10E1:217C:5A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "RBE-TV",
+      "reference": "1:0:19:3F9:10E1:217C:5A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "Tring Comedy",
+      "reference": "1:0:1:4EAA:CA6:3:EB0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "RTL HAROM.",
+      "reference": "1:0:16:52B7:C99:3:EB0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "RTL KETTO.",
+      "reference": "1:0:16:52B8:C99:3:EB0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "Great!Christmas",
+      "reference": "1:0:1:D052:83E:2:11A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "Great! Xmas+1",
+      "reference": "1:0:1:D057:83E:2:11A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "TC ATV 1",
+      "reference": "1:0:1:EA60:14B4:9C:5A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "added",
+      "name": "Unknown",
+      "reference": "1:0:1:FFFE:14B4:9C:5A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "TV Rain",
+      "reference": "1:0:1:1446:CA2:3:EB0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "Together",
+      "reference": "1:0:1:1AD8:7E7:2:11A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "BFM TV",
+      "reference": "1:0:19:206D:432:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "CANAL+LIVE 7",
+      "reference": "1:0:19:2071:432:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "CANAL+LIVE 8",
+      "reference": "1:0:19:2072:432:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "CANAL+LIVE 9",
+      "reference": "1:0:19:2073:432:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "RMC STORY",
+      "reference": "1:0:19:2075:432:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "L'EQUIPE",
+      "reference": "1:0:19:2076:432:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "CANAL+GRAND ECRAN",
+      "reference": "1:0:19:207A:432:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "F3 AQUITAINE",
+      "reference": "1:0:1:207B:432:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "CANAL+LIVE 10",
+      "reference": "1:0:19:207C:432:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "CANAL+BOX OFFICE UHD",
+      "reference": "1:0:1F:207D:432:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "CANAL+LIVE 6",
+      "reference": "1:0:19:207E:432:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "ARTE",
+      "reference": "1:0:19:2081:432:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "GULLI",
+      "reference": "1:0:19:2083:432:1:C00000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "CANALE 235",
+      "reference": "1:0:16:21:204:1D:5A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "World Poker Tour",
+      "reference": "1:0:1:2BD:14B4:13E:820000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "Bare Knuckles Fighting Championship",
+      "reference": "1:0:1:2C4:14B4:13E:820000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "MVMT Movement of Culture",
+      "reference": "1:0:1:2C5:14B4:13E:820000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "WildTV",
+      "reference": "1:0:1:2C7:14B4:13E:820000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "SERVICE IP/MAC NOTIFICATION",
+      "reference": "1:0:1:320:3E8:1:822BD3:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "SERVICE IP/MAC NOTIFICATION",
+      "reference": "1:0:1:320:3EB:2:820000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "dn1-sgp-BASIC",
+      "reference": "1:0:C:3E8:3E8:1:822BD3:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "dn2-sgp-HVS-3",
+      "reference": "1:0:C:7D3:3EB:2:820000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
+      "kind": "removed",
+      "name": "Faith UK",
+      "reference": "1:0:1:C4D0:811:2:11A0000:0:0:0:",
+      "provider_name": "Vhannibal SAT",
+      "at": "2026-12-13T21:57:46.596703+00:00"
+    },
+    {
+      "provider": "skylink-sk",
       "kind": "tuning_changed",
       "name": "SEASONS",
       "old_reference": "1:0:19:4285:446:1:C00000:0:0:0:",
@@ -5496,1575 +6461,7 @@
       },
       "provider_name": "Vhannibal SAT",
       "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TSD HD",
-      "reference": "1:0:19:1395:50E1:217C:5A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12226
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "FREEДОМ",
-      "reference": "1:0:16:1396:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "CANALE 88",
-      "reference": "1:0:19:1396:50E1:217C:5A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12226
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "XY Plus",
-      "reference": "1:0:16:1397:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "C3T",
-      "reference": "1:0:16:1397:50E1:217C:5A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12226
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Cine TV Plus",
-      "reference": "1:0:16:1398:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "БГ+",
-      "reference": "1:0:16:139A:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "CANALE ITALIA extra",
-      "reference": "1:0:1:139A:50E1:217C:5A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12226
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Фен Фолк",
-      "reference": "1:0:16:139B:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "RADIO BRUNO Toscana",
-      "reference": "1:0:16:139B:50E1:217C:5A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12226
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "BG Music Channel",
-      "reference": "1:0:16:139C:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Dorcel TV HD",
-      "reference": "1:0:19:139C:4F4C:16E:A00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 10762
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "BBC Earth",
-      "reference": "1:0:16:139D:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "NHK WORLD-JPN",
-      "reference": "1:0:19:139D:3EA:1:C00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11229
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Travel TV",
-      "reference": "1:0:16:139E:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Code Health",
-      "reference": "1:0:16:139F:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "ERT COSMOS",
-      "reference": "1:0:1:139:157C:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11823
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "MAX Sport 3 HD",
-      "reference": "1:0:19:139:2648:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12673
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Dorcel TV",
-      "reference": "1:0:16:13A0:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Hitmix",
-      "reference": "1:0:16:13A1:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Dorcel TV HD",
-      "reference": "1:0:19:13A1:4F4C:16E:A00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 10762
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Virgin One+1",
-      "reference": "1:0:1:13A1:7E7:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12148
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "WNESS TV",
-      "reference": "1:0:16:13A3:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "FILMBOX+ emotion",
-      "reference": "1:0:16:13A4:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Love Nature",
-      "reference": "1:0:16:13A5:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Antena 3",
-      "reference": "1:0:16:13A6:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Al Jazeera English HD",
-      "reference": "1:0:19:13A7:3EA:1:C00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11229
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Private TV",
-      "reference": "1:0:16:13A8:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Sky One HD",
-      "reference": "1:0:19:13A8:7ED:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12266
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "FILMBOX+ one",
-      "reference": "1:0:16:13A9:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TV 21",
-      "reference": "1:0:16:13AA:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "RTL",
-      "reference": "1:0:16:13AB:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "MAX Sport 1 HD",
-      "reference": "1:0:19:13AC:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "MAX Sport 2 HD",
-      "reference": "1:0:19:13AD:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "KANAL 7 Avrupa",
-      "reference": "1:0:16:13AE:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Show Max",
-      "reference": "1:0:16:13AF:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "MagentaSport4League",
-      "reference": "1:0:1:13A:157C:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11823
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "HABERTURK",
-      "reference": "1:0:16:13B0:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Yaban TV",
-      "reference": "1:0:16:13B1:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Current Time",
-      "reference": "1:0:16:13B2:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Discovery Channel",
-      "reference": "1:0:16:13B3:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Mate Kitchen",
-      "reference": "1:0:16:13B4:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Virgin Four HD",
-      "reference": "1:0:19:13B4:7F2:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12363
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Daystar",
-      "reference": "1:0:16:13B5:2710:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12713
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "5047",
-      "reference": "1:0:19:13B7:7ED:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12266
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Sky Nature HD",
-      "reference": "1:0:19:13B8:7E0:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12012
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "SkySp Golf HD",
-      "reference": "1:0:19:13B9:7EB:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12226
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Aragon TV",
-      "reference": "1:0:1F:13BA:3EA:1:C00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11229
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Tring Sport 1 HD",
-      "reference": "1:0:19:13BA:5014:16E:A00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 10804
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "IB3",
-      "reference": "1:0:1F:13BB:3EA:1:C00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11229
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "La 7 Castillaleon",
-      "reference": "1:0:1F:13BC:3EA:1:C00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11229
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Sky Mix HD",
-      "reference": "1:0:19:13BC:7E8:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12168
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Extremadura TV",
-      "reference": "1:0:1F:13BD:3EA:1:C00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11229
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TVG1",
-      "reference": "1:0:1F:13BE:3EA:1:C00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11229
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "nova MAD GREEKZ",
-      "reference": "1:0:1:13B:157C:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11823
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "NG Wild HD",
-      "reference": "1:0:19:13B:2648:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12673
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Nat Geo HD",
-      "reference": "1:0:19:13C:2648:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12673
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "E4 HD",
-      "reference": "1:0:19:13D4:7EB:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12226
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Klan Kosova HD",
-      "reference": "1:0:19:13D8:51A4:16E:A00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 10887
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Планета HD",
-      "reference": "1:0:19:13D:2648:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12673
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Sky Sport Bundesliga 6",
-      "reference": "1:0:19:13D:6:85:C00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11914
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "CNBC HD",
-      "reference": "1:0:19:13E0:7E8:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12168
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "SkySp Mix",
-      "reference": "1:0:1:13E3:7E7:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12148
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "HGTV Central Europe HD",
-      "reference": "1:0:19:13EC:C3AA:9E:5A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11881
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "MEGA HD",
-      "reference": "1:0:1:13E:157C:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11823
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "bTV HD",
-      "reference": "1:0:19:13E:2648:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12673
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Sky Sport 6",
-      "reference": "1:0:19:13E:6:85:C00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11914
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TV PULS HD",
-      "reference": "1:0:1:13F1:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Puls 2 HD",
-      "reference": "1:0:1:13F2:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "WP",
-      "reference": "1:0:1:13F3:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "HBO2 HD",
-      "reference": "1:0:1:13F4:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "BB VIP Kosova 1",
-      "reference": "1:0:19:13F6:51A4:16E:A00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 10887
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "National Geographic Wild HD",
-      "reference": "1:0:1:13F6:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TVP 3",
-      "reference": "1:0:1:13F7:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "HBO3 HD",
-      "reference": "1:0:1:13F9:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TeenNick",
-      "reference": "1:0:1:13FC:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Viasat True Crime",
-      "reference": "1:0:1:13FD:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "AXN SPIN HD",
-      "reference": "1:0:1:13FE:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Active Family",
-      "reference": "1:0:1:13FF:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Βουλή",
-      "reference": "1:0:1:13F:157C:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11823
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "bTV Action HD",
-      "reference": "1:0:19:13F:2648:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12673
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TVR CULTURAL",
-      "reference": "1:0:1:13:C8:1:A00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11512
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "AMC",
-      "reference": "1:0:1:1401:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Motowizja HD",
-      "reference": "1:0:1:1402:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TVS",
-      "reference": "1:0:1:1403:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TVP ABC",
-      "reference": "1:0:1:1404:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TVP Historia",
-      "reference": "1:0:1:1405:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "SkyDocumntrs",
-      "reference": "1:0:1:1407:7E7:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12148
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "ADVENTURE HD",
-      "reference": "1:0:1:140B:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "ANTENA",
-      "reference": "1:0:1:140C:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "RING HD",
-      "reference": "1:0:19:140:2648:D5:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12673
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "SZLAGIER TV",
-      "reference": "1:0:1:1411:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TVC",
-      "reference": "1:0:1:1412:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TVC SUPER",
-      "reference": "1:0:1:1413:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "BB VIP Kosova 2",
-      "reference": "1:0:19:1414:51A4:16E:A00000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 10887
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Sky Comedy HD",
-      "reference": "1:0:19:1418:7E5:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12110
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Sky Kids HD",
-      "reference": "1:0:19:141B:7E0:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12012
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "RTÉ2+1",
-      "reference": "1:0:1:1426:7E7:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12148
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "STV HD",
-      "reference": "1:0:19:1430:7E8:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12168
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Belarus Tomorrow",
-      "reference": "1:0:19:1437:CA2:3:EB0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12363
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Sky Comedy",
-      "reference": "1:0:1:1439:7E7:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12148
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TBN Ukraine",
-      "reference": "1:0:1:143C:CA2:3:EB0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12363
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Disney Jr HD",
-      "reference": "1:0:19:143F:7E9:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12188
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Novasports5HD",
-      "reference": "1:0:1:143:157C:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11823
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TV Rain",
-      "reference": "1:0:1:1446:CA2:3:EB0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12363
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Disney+CineHD",
-      "reference": "1:0:19:1447:7EE:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12285
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Sky Nature",
-      "reference": "1:0:1:144A:7E7:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12148
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "DATA",
-      "reference": "1:0:1:144F:5DC:13E:820000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11488
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "TLC Balkans HD",
-      "reference": "1:0:19:1450:C3AA:9E:5A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 11881
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Channel 4 South & East HD",
-      "reference": "1:0:19:1452:7F2:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12363
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "SES_LCN2",
-      "reference": "1:0:1:1455:C98:3:EB0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12168
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
-    },
-    {
-      "provider": "skylink-sk",
-      "kind": "metadata_changed",
-      "name": "Sky Crime",
-      "reference": "1:0:1:1457:7E4:2:11A0000:0:0:0:",
-      "details": {
-        "frequency_mhz": {
-          "old": null,
-          "new": 12090
-        }
-      },
-      "provider_name": "Vhannibal SAT",
-      "at": "2026-11-08T15:26:00.468256+00:00"
     }
   ],
-  "last_change_at": "2026-12-06T20:43:38.974774+00:00"
+  "last_change_at": "2026-12-13T21:57:46.596703+00:00"
 }
