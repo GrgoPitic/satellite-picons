@@ -217,12 +217,6 @@
         "fastscan": 38
       },
       {
-        "name": "Film+ HD",
-        "position": "23.5E",
-        "frequency_mhz": 12110,
-        "fastscan": 40
-      },
-      {
         "name": "Story 4 CZ",
         "position": "23.5E",
         "frequency_mhz": 11739,
@@ -1135,7 +1129,7 @@
         "fastscan": 456
       },
       {
-        "name": "TELEGOLD SD",
+        "name": "TELEGOLD ALT",
         "position": "19.2E",
         "frequency_mhz": 12633,
         "fastscan": 457
@@ -1273,13 +1267,13 @@
         "fastscan": 486
       },
       {
-        "name": "ARAGON TV INT.",
+        "name": "TEST ARAGON TV INT.",
         "position": "19.2E",
         "frequency_mhz": 11317,
         "fastscan": 487
       },
       {
-        "name": "OLD CANAL SUR A.",
+        "name": "M+ ACCI©N",
         "position": "19.2E",
         "frequency_mhz": 11156,
         "fastscan": 490
@@ -1349,6 +1343,36 @@
         "position": "23.5E",
         "frequency_mhz": 12480,
         "fastscan": 561
+      },
+      {
+        "name": "Story 4",
+        "position": "23.5E",
+        "frequency_mhz": 12245,
+        "fastscan": 563
+      },
+      {
+        "name": "Cool TV",
+        "position": "23.5E",
+        "frequency_mhz": 12422,
+        "fastscan": 564
+      },
+      {
+        "name": "Sorozat +",
+        "position": "23.5E",
+        "frequency_mhz": 12422,
+        "fastscan": 565
+      },
+      {
+        "name": "Film +",
+        "position": "23.5E",
+        "frequency_mhz": 12422,
+        "fastscan": 566
+      },
+      {
+        "name": "TV 2",
+        "position": "23.5E",
+        "frequency_mhz": 12422,
+        "fastscan": 567
       },
       {
         "name": "VLNA ZS",
@@ -3003,7 +3027,7 @@
         "fastscan": 456
       },
       {
-        "name": "TELEGOLD SD",
+        "name": "TELEGOLD ALT",
         "position": "19.2E",
         "frequency_mhz": 12633,
         "fastscan": 457
@@ -3141,13 +3165,13 @@
         "fastscan": 486
       },
       {
-        "name": "ARAGON TV INT.",
+        "name": "TEST ARAGON TV INT.",
         "position": "19.2E",
         "frequency_mhz": 11317,
         "fastscan": 487
       },
       {
-        "name": "OLD CANAL SUR A.",
+        "name": "M+ ACCI©N",
         "position": "19.2E",
         "frequency_mhz": 11156,
         "fastscan": 490
@@ -3223,6 +3247,36 @@
         "position": "23.5E",
         "frequency_mhz": 12110,
         "fastscan": 562
+      },
+      {
+        "name": "Story 4",
+        "position": "23.5E",
+        "frequency_mhz": 12245,
+        "fastscan": 563
+      },
+      {
+        "name": "Cool TV",
+        "position": "23.5E",
+        "frequency_mhz": 12422,
+        "fastscan": 564
+      },
+      {
+        "name": "Sorozat +",
+        "position": "23.5E",
+        "frequency_mhz": 12422,
+        "fastscan": 565
+      },
+      {
+        "name": "Film +",
+        "position": "23.5E",
+        "frequency_mhz": 12422,
+        "fastscan": 566
+      },
+      {
+        "name": "TV 2",
+        "position": "23.5E",
+        "frequency_mhz": 12422,
+        "fastscan": 567
       },
       {
         "name": "CRo RADIOZURNAL",
