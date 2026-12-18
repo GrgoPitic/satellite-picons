@@ -1129,7 +1129,7 @@
         "fastscan": 456
       },
       {
-        "name": "TELEGOLD ALT",
+        "name": "TELEGOLD_ALT",
         "position": "19.2E",
         "frequency_mhz": 12633,
         "fastscan": 457
@@ -3027,7 +3027,7 @@
         "fastscan": 456
       },
       {
-        "name": "TELEGOLD ALT",
+        "name": "TELEGOLD_ALT",
         "position": "19.2E",
         "frequency_mhz": 12633,
         "fastscan": 457
